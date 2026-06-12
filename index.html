@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sweetheart</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- SPLASH / COUNTDOWN -->
+<div id="splash">
+  <div class="splash-stars" id="splashStars"></div>
+  <div class="splash-heart">&#10084;</div>
+  <div id="countdown">10</div>
+  <div class="splash-text">Get ready for something special</div>
+</div>
+
+<!-- CONFETTI CANVAS -->
+<canvas id="confetti-canvas"></canvas>
+
+<!-- BACKGROUND PARTICLES -->
+<canvas id="particles-canvas"></canvas>
+
+<audio id="bg-music" preload="auto" loop style="display:none">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MAIN CONTENT -->
+<div id="main">
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="balloon-container" id="balloonContainer"></div>
+    <div class="section-inner" style="position:relative;z-index:1;">
+      <div class="hero-subtitle">Happy Birthday</div>
+      <div class="hero-title">My Princess</div>
+      <div class="hero-quote">The world is brighter with you</div>
+      <div class="hero-name" id="heroName">&#10084; Sweetheart &#10084;</div>
+      <div class="hero-rose">&#127801;</div>
+    </div>
+  </section>
+
+  <!-- CELEBRATION COUNTDOWN -->
+  <section id="celebration">
+    <div class="section-inner">
+      <div class="celebration-number reveal">19</div>
+      <div class="celebration-label reveal reveal-delay-1">Years of Beautiful You</div>
+      <div class="celebration-msg reveal reveal-delay-2">
+        "Every moment with you feels like a celebration. Here's to you, to us, and to all the beautiful memories we're yet to make."
+      </div>
+    </div>
+  </section>
+
+  <!-- LOVE LETTER -->
+  <section id="letter">
+    <div class="section-inner">
+      <div class="letter-card reveal">
+        <span class="letter-rose">&#127801;</span>
+        <h3>To the one who owns my heart</h3>
+        <div class="letter-text" id="letterText">
+          <span id="typewriter"></span><span class="cursor"></span>
+        </div>
+        <div class="letter-signature">Forever yours</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline">
+    <div class="section-inner">
+      <h2 class="reveal" style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:0.5rem;">Our Story</h2>
+      <p class="reveal reveal-delay-1" style="color:rgba(255,255,255,0.5);margin-bottom:1rem;">A journey of love and laughter</p>
+      <div class="timeline-container" id="timelineContainer">
+        <!-- items added by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY (Photos + Videos) -->
+  <section id="gallery">
+    <div class="section-inner">
+      <h2 class="reveal" style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:0.5rem;">Our Moments</h2>
+      <p class="reveal reveal-delay-1" style="color:rgba(255,255,255,0.5);margin-bottom:1rem;">Every picture and video tells our story</p>
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- items added by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CAKE -->
+  <section id="cake-section">
+    <div class="section-inner">
+      <h2 class="reveal" style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);margin-bottom:0.5rem;">Make a Wish</h2>
+      <p class="reveal reveal-delay-1" style="color:rgba(255,255,255,0.5);margin-bottom:0.5rem;">Tap the candles to blow them out</p>
+      <div class="cake-container reveal reveal-delay-2">
+        <div class="cake-candles" id="candles"></div>
+        <div class="cake-top">
+          <div class="cake-frosting"></div>
+        </div>
+        <div class="cake-middle"></div>
+        <div class="cake-base"></div>
+        <div class="cake-plate"></div>
+      </div>
+      <div class="cake-message" id="cakeMessage">&#127874; Make a wish, my love...</div>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section id="finale">
+    <div class="section-inner">
+      <div class="finale-title reveal">I Love You</div>
+      <div class="finale-sub reveal reveal-delay-1">More than words can ever say</div>
+      <div class="finale-hearts" id="finaleHearts"></div>
+      <button class="music-btn reveal reveal-delay-2" id="musicToggle">&#9835; Play Music</button>
+      <div class="finale-credit reveal reveal-delay-3">Made with &#10084; just for you</div>
+    </div>
+  </section>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close">&times;</span>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
